@@ -3,7 +3,7 @@
 React + TypeScript frontend, Convex backend, Convex Auth (email + password).
 Auth -> RBAC -> backend function -> database. The browser is never trusted.
 
-## Run it (free Convex tier, no Macaly)
+## Run it
     npm install
     npx convex dev        # log in, create a project; it writes VITE_CONVEX_URL to .env.local
     npx @convex-dev/auth  # one-time: generates JWT keys for Convex Auth
